@@ -1,0 +1,253 @@
+PROPRIETARY LICENSE AGREEMENT
+
+Copyright (c) 2025-2026 Salik Khan, Adnan Firdous, Saliq Bashir
+All Rights Reserved.
+
+PROJECT A.N.T.S. (Autonomous Network of Telepathic Swarms)
+
+TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+1. DEFINITIONS
+
+"Software" refers to Project A.N.T.S., including all source code, object code,
+documentation, configuration files, data models, algorithms, interfaces, and any
+derivative works thereof.
+
+"Authors" refers to Salik Khan (CSE-24-23), Adnan Firdous (CSE-24-56), and
+Saliq Bashir (CSE-24-32), collectively and individually.
+
+"Authorized User" refers to any individual or entity who has received explicit
+written permission from the Authors to use the Software under specified terms.
+
+"Use" means accessing, executing, copying, modifying, distributing, or creating
+derivative works based on the Software.
+
+2. GRANT OF LICENSE
+
+This Software and all associated intellectual property rights are the exclusive
+property of the Authors. No license, right, or interest in the Software is granted
+except as explicitly provided herein.
+
+3. RESTRICTIONS
+
+3.1 PROHIBITED USES
+
+WITHOUT EXPLICIT WRITTEN PERMISSION FROM ALL AUTHORS, THE FOLLOWING ARE
+STRICTLY PROHIBITED:
+
+a) Any commercial use, including but not limited to:
+
+- Selling, licensing, or sublicensing the Software
+- Incorporating the Software into commercial products or services
+- Using the Software to provide paid services
+- Using the Software in any revenue-generating activity
+
+b) Any personal use, including but not limited to:
+
+- Installation on personal devices
+- Modification for personal projects
+- Distribution to third parties
+- Public or private deployment
+
+c) Any academic or research use without explicit permission
+
+d) Reverse engineering, decompilation, or disassembly of the Software
+
+e) Removing, altering, or obscuring any copyright, trademark, or other
+proprietary notices
+
+f) Creating derivative works based on the Software
+
+g) Publishing, displaying, or distributing the Software or any portion thereof
+
+h) Using the Software for competitive analysis or benchmarking
+
+i) Extracting algorithms, methods, or techniques for use in other projects
+
+j) Training machine learning models on the Software or its outputs
+
+4. AUTHORIZED USE
+
+4.1 OBTAINING PERMISSION
+
+To request permission to use the Software, interested parties must:
+
+a) Submit a written request to all Authors via registered mail or verified
+electronic communication
+
+b) Specify the intended use, scope, duration, and any commercial implications
+
+c) Provide detailed information about the requesting individual or organization
+
+d) Agree to any terms, conditions, and compensation specified by the Authors
+
+4.2 PERMISSION REQUIREMENTS
+
+Permission must be:
+
+a) Granted in writing by ALL Authors
+b) Signed and dated by all parties
+c) Specific as to scope, duration, and permitted uses
+d) Non-transferable without additional written consent
+e) Subject to revocation at the Authors' discretion
+
+5. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, TITLE, OR NON-INFRINGEMENT.
+
+THE AUTHORS SHALL NOT BE LIABLE FOR ANY DAMAGES, INCLUDING BUT NOT LIMITED TO:
+
+- Direct, indirect, incidental, or consequential damages
+- Loss of profits, data, or business opportunities
+- Personal injury or property damage
+- Any damages arising from use or inability to use the Software
+
+THIS DISCLAIMER APPLIES EVEN IF THE AUTHORS HAVE BEEN ADVISED OF THE POSSIBILITY
+OF SUCH DAMAGES.
+
+6. INTELLECTUAL PROPERTY RIGHTS
+
+6.1 OWNERSHIP
+
+All rights, title, and interest in and to the Software, including all intellectual
+property rights, remain exclusively with the Authors. This includes:
+
+a) Patents, patent applications, and patentable inventions
+b) Copyrights, copyright registrations, and copyrightable works
+c) Trade secrets and confidential information
+d) Trademarks, service marks, trade names, and trade dress
+e) Algorithms, methodologies, and technical know-how
+f) Moral rights and rights of attribution
+
+6.2 INNOVATIONS
+
+Any innovations, improvements, modifications, or derivative works created based
+on the Software, whether by the Authors or any Authorized User, shall be the
+exclusive property of the Authors.
+
+7. CONFIDENTIALITY
+
+The Software contains proprietary and confidential information of the Authors.
+Any person who accesses the Software, whether authorized or unauthorized, agrees:
+
+a) To maintain the confidentiality of all proprietary information
+b) Not to disclose any aspect of the Software to third parties
+c) To use reasonable measures to prevent unauthorized access
+d) To immediately notify the Authors of any suspected breach
+
+8. ENFORCEMENT
+
+8.1 VIOLATIONS
+
+Any unauthorized use of the Software constitutes:
+
+a) Copyright infringement under applicable law
+b) Breach of this License Agreement
+c) Misappropriation of trade secrets
+d) Grounds for immediate legal action
+
+8.2 REMEDIES
+
+The Authors reserve all legal rights and remedies, including:
+
+a) Injunctive relief to prevent further violations
+b) Monetary damages, including statutory damages and disgorgement of profits
+c) Recovery of attorney fees and costs
+d) Criminal prosecution where applicable
+e) Any other remedies available under law or equity
+
+8.3 JURISDICTION
+
+This License shall be governed by the laws of [Applicable Jurisdiction], without
+regard to conflict of law provisions. Any disputes shall be resolved exclusively
+in the courts of [Applicable Jurisdiction].
+
+9. TERMINATION
+
+9.1 AUTOMATIC TERMINATION
+
+Any violation of this License results in automatic termination of any rights
+that may have been granted, whether explicitly or implicitly.
+
+9.2 EFFECT OF TERMINATION
+
+Upon termination:
+
+a) All rights to use the Software immediately cease
+b) All copies of the Software must be destroyed
+c) Written certification of destruction must be provided to the Authors
+d) All obligations regarding confidentiality remain in effect indefinitely
+
+10. ATTRIBUTION
+
+If permission is granted for use, all uses must include prominent attribution:
+
+"Powered by Project A.N.T.S. (Autonomous Network of Telepathic Swarms)
+Developed by Salik Khan, Adnan Firdous, and Saliq Bashir
+Used under explicit permission. All rights reserved."
+
+11. EXPORT CONTROL
+
+The Software may be subject to export control laws and regulations. Users are
+responsible for compliance with all applicable international and national laws
+regarding export, re-export, transfer, and use of the Software.
+
+12. THIRD-PARTY COMPONENTS
+
+The Software may incorporate third-party open-source components. Such components
+remain subject to their original licenses. This License applies only to the
+original work created by the Authors, not to third-party components.
+
+13. ENTIRE AGREEMENT
+
+This License constitutes the entire agreement between the parties regarding the
+Software and supersedes all prior or contemporaneous understandings, whether
+written or oral.
+
+14. AMENDMENTS
+
+This License may only be amended by written agreement signed by all Authors. No
+waiver of any provision shall be deemed or constitute a waiver of any other
+provision.
+
+15. SEVERABILITY
+
+If any provision of this License is held to be unenforceable, the remaining
+provisions shall remain in full force and effect.
+
+16. CONTACT INFORMATION
+
+For permission requests or license inquiries, contact:
+
+Salik Khan (Team Lead)
+CSE-24-23
+[Contact information to be provided upon request]
+
+Adnan Firdous
+CSE-24-56
+[Contact information to be provided upon request]
+
+Saliq Bashir
+CSE-24-32
+[Contact information to be provided upon request]
+
+---
+
+BY ACCESSING, VIEWING, OR USING THIS SOFTWARE IN ANY MANNER, YOU ACKNOWLEDGE
+THAT YOU HAVE READ THIS LICENSE, UNDERSTAND IT, AND AGREE TO BE BOUND BY ITS
+TERMS AND CONDITIONS.
+
+IF YOU DO NOT AGREE TO THESE TERMS, YOU ARE NOT AUTHORIZED TO ACCESS OR USE
+THIS SOFTWARE AND MUST IMMEDIATELY CEASE ALL INTERACTION WITH IT.
+
+UNAUTHORIZED USE WILL BE PROSECUTED TO THE FULLEST EXTENT OF THE LAW.
+
+---
+
+Project A.N.T.S. - Autonomous Network of Telepathic Swarms
+VBYLD 2026 Hackathon Submission
+Theme: Disaster Mitigation & Resilience
+
+Copyright (c) 2025-2026. All Rights Reserved.
